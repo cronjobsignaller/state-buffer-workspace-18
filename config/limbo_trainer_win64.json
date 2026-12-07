@@ -1,0 +1,7 @@
+{
+  "package": "limbo-trainer-win64",
+  "target": "LIMBO",
+  "version": "v2.1.7",
+  "arch": "x86_64",
+  "salt": "7812a9"
+}
